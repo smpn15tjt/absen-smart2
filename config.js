@@ -3,8 +3,8 @@
 // Cara mendapatkan: Dashboard Supabase -> Project Settings -> API
 // =========================================================================
 window.APP_CONFIG = {
-  SUPABASE_URL: 'https://GANTI-PROJECT-ID-ANDA.supabase.co',
-  SUPABASE_ANON_KEY: 'GANTI-DENGAN-ANON-PUBLIC-KEY-ANDA',
+  SUPABASE_URL: 'https://xpafoqesplyurxxugfjf.supabase.co',
+  SUPABASE_ANON_KEY: 'sb_publishable_JbD9GN3dPy-mQQHUndxdGA_2pxivAnk',
   STORAGE_BUCKET: 'selfie-absensi',
   FOTO_BUCKET: 'foto-siswa'
 };
